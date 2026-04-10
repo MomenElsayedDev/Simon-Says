@@ -8,6 +8,8 @@ A hardware-software Simon Says game built with Arduino and Processing. The game 
 
 ```
 simon-says/
+├── assets/
+|   └── logo.png
 ├── SimonSays.pde       # Processing sketch (game logic + visuals)
 └── simon_arduino/
     └── simon_arduino.ino   # Arduino sketch (hardware control)
